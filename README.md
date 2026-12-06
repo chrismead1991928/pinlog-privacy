@@ -6,4 +6,4 @@
 - English: https://chrismead1991928.github.io/pinlog-privacy/en.html
 
 This repository only hosts the privacy policy pages of the Pin Log Android app.
-Contact: pinlog.support@gmail.com
+Contact: chrismead1991928@gmail.com
