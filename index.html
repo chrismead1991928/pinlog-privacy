@@ -9,36 +9,39 @@
   * { box-sizing: border-box; }
   body { margin:0; background:var(--bg); color:var(--ink);
          font:16px/1.75 -apple-system,"Segoe UI",Roboto,"Helvetica Neue","PingFang SC","Microsoft YaHei",sans-serif; }
-  main { max-width: 760px; margin: 0 auto; padding: 40px 22px 72px; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 22px 72px; }
+  .langs { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13.5px; margin:0 0 22px;
+            padding-bottom:14px; border-bottom:1px solid var(--line); }
+  .langs a { color:var(--accent); text-decoration:none; }
+  .langs a:hover { text-decoration:underline; }
+  .langs .cur { color:var(--muted); font-weight:600; }
   h1 { font-size: 26px; line-height:1.3; margin: 0 0 6px; }
   .sub { color: var(--muted); font-size: 14px; margin: 0 0 28px; }
-  .lang { float: right; font-size: 14px; }
-  .lang a { color: var(--accent); }
   h2 { font-size: 18px; margin: 32px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
   h2:first-of-type { border-top: 0; padding-top: 0; }
   p, li { font-size: 16px; }
   ul { padding-left: 20px; }
   table { width: 100%; border-collapse: collapse; margin: 10px 0 4px; font-size: 15px; }
   th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
-  th { color: var(--muted); font-weight: 600; width: 34%; }
+  th { color: var(--muted); font-weight: 600; width: 30%; }
   .note { background:#f1f6ec; border-left:3px solid var(--accent); padding:12px 14px; margin:18px 0; font-size:15px; }
   footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
   a { color: var(--accent); }
+  @media (max-width: 480px) {
+    th { width: 38%; }
+    main { padding: 26px 18px 60px; }
+  }
 </style>
 </head>
 <body>
 <main>
-  <span class="lang"><a href="./en.html">English</a></span>
+  <nav class="langs"><span class="cur">简体中文</span> <a href="./en.html" hreflang="en">English</a> <a href="./ja.html" hreflang="ja">日本語</a> <a href="./ko.html" hreflang="ko">한국어</a> <a href="./de.html" hreflang="de">Deutsch</a> <a href="./es.html" hreflang="es">Español</a> <a href="./pt.html" hreflang="pt">Português</a> <a href="./ru.html" hreflang="ru">Русский</a> <a href="./hi.html" hreflang="hi">हिन्दी</a> <a href="./id.html" hreflang="id">Bahasa Indonesia</a></nav>
   <h1>图钉日志 隐私政策</h1>
   <p class="sub">生效日期：2026 年 12 月 6 日 · 适用应用：图钉日志（Pin Log，包名 com.worklog.app.side）</p>
 
-  <div class="note">
-    一句话：<strong>你的笔记和照片只存在你自己的手机上。</strong>我们不上传、不收集、不共享，也没有账号体系。
-  </div>
-
+  <div class="note">一句话：<strong>你的笔记和照片只存在你自己的手机上。</strong>我们不上传、不收集、不共享，也没有账号体系。</div>
   <h2>1. 我们收集哪些数据</h2>
   <p>不收集。应用没有服务器，没有账号，也不含统计分析、广告或第三方追踪 SDK。你写的每一条记录、每张照片、每个项目名称，都保存在应用自己的本地数据库里（设备内部存储）。</p>
-
   <h2>2. 应用会接触哪些设备能力</h2>
   <table>
     <tr><th>相机</th><td>仅在你主动点「拍照」时调用系统相机拍一张，照片随记录一起存在本机。应用不申请相机权限，也不在后台拍照。</td></tr>
@@ -47,17 +50,14 @@
     <tr><th>精确闹钟</th><td>让每日提醒尽量准点触发。若系统不允许，提醒会退化为几分钟内的大致时间。</td></tr>
     <tr><th>振动</th><td>收藏按钮的一次轻微触感反馈，可在系统设置里关闭。</td></tr>
   </table>
-
   <h2>3. 网络与付款</h2>
   <p>除了下面这一项，应用不发起任何网络请求：</p>
   <ul>
     <li><strong>Pro 解锁（一次性内购）</strong>：付款由 Google Play 完成。应用只向 Google Play 查询「这件商品是否已购买」以及本地化价格，用于判断是否解锁 Pro。我们不接触、也不存储你的支付信息（卡号、账单地址等）。相关处理适用 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隐私政策</a>。</li>
   </ul>
   <p>你可以随时在 Google Play 的「付款和订阅」里查看、管理这笔购买；卸载重装后，点应用内的「恢复购买」即可重新解锁。</p>
-
   <h2>4. 数据共享与第三方</h2>
   <p>不共享。应用不向任何第三方发送你的记录、照片或使用行为。你主动使用「导出 PDF / TXT / Markdown」或「备份为 JSON」时，文件写到你选择的本地位置，是否分享由你决定。</p>
-
   <h2>5. 数据保存与删除</h2>
   <ul>
     <li>数据保存在本机，保留到你删除为止。</li>
@@ -65,19 +65,14 @@
     <li>整个应用的数据：卸载应用即全部删除。删除不可恢复，请先用「备份数据」导出 JSON。</li>
     <li>应用不做云端同步，因此没有「服务端副本」需要另行删除。</li>
   </ul>
-
   <h2>6. 儿童</h2>
   <p>本应用面向成年人及一般用户的工作记录场景，不面向 13 岁以下儿童，也不会有意收集儿童信息（应用本身不收集任何人的信息）。</p>
-
   <h2>7. 你的权利</h2>
   <p>由于数据只在你设备上，访问、更正、导出、删除都可以在应用内直接完成，无需向我们提出申请，也无需等待处理。若你所在地区（如欧盟、英国、加州）的法律赋予你额外的数据权利，同样因为你设备上不存在我们持有的个人数据，这些权利已由「数据不出设备」这一设计本身满足。</p>
-
   <h2>8. 政策变更</h2>
   <p>若将来应用增加需要联网的功能（例如云同步），我们会在本页更新政策并在应用内提示，重大变更会要求你重新确认后才启用。</p>
-
   <h2>9. 联系方式</h2>
-  <p>任何隐私相关的问题、疑问或投诉，请发邮件至 <a href="mailto:pinlog.support@gmail.com">pinlog.support@gmail.com</a>。我们通常在 7 个工作日内回复。</p>
-
+  <p>任何隐私相关的问题、疑问或投诉，请发邮件至 <a href="mailto:chrismead1991928@gmail.com">chrismead1991928@gmail.com</a>。我们通常在 7 个工作日内回复。</p>
   <footer>图钉日志（Pin Log）· 本页可离线保存，也可在应用「设置 → 隐私政策」中随时打开。</footer>
 </main>
 </body>

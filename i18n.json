@@ -1,0 +1,522 @@
+{
+  "zh": {
+    "file": "index.html",
+    "html_lang": "zh-CN",
+    "label": "简体中文",
+    "title": "图钉日志 · 隐私政策",
+    "h1": "图钉日志 隐私政策",
+    "sub": "生效日期：2026 年 12 月 6 日 · 适用应用：图钉日志（Pin Log，包名 com.worklog.app.side）",
+    "note": "一句话：<strong>你的笔记和照片只存在你自己的手机上。</strong>我们不上传、不收集、不共享，也没有账号体系。",
+    "sections": [
+      {"h": "1. 我们收集哪些数据", "blocks": [
+        {"t": "p", "v": "不收集。应用没有服务器，没有账号，也不含统计分析、广告或第三方追踪 SDK。你写的每一条记录、每张照片、每个项目名称，都保存在应用自己的本地数据库里（设备内部存储）。"}
+      ]},
+      {"h": "2. 应用会接触哪些设备能力", "blocks": [
+        {"t": "table", "rows": [
+          ["相机", "仅在你主动点「拍照」时调用系统相机拍一张，照片随记录一起存在本机。应用不申请相机权限，也不在后台拍照。"],
+          ["相册 / 文件", "仅在你主动点「相册」时，通过系统提供的照片选择器选择图片。应用不申请读取整个相册或存储空间的权限。"],
+          ["通知", "仅用于你自行开启的「每日提醒」。可随时在系统设置里关闭。"],
+          ["精确闹钟", "让每日提醒尽量准点触发。若系统不允许，提醒会退化为几分钟内的大致时间。"],
+          ["振动", "收藏按钮的一次轻微触感反馈，可在系统设置里关闭。"]
+        ]}
+      ]},
+      {"h": "3. 网络与付款", "blocks": [
+        {"t": "p", "v": "除了下面这一项，应用不发起任何网络请求："},
+        {"t": "ul", "items": ["<strong>Pro 解锁（一次性内购）</strong>：付款由 Google Play 完成。应用只向 Google Play 查询「这件商品是否已购买」以及本地化价格，用于判断是否解锁 Pro。我们不接触、也不存储你的支付信息（卡号、账单地址等）。相关处理适用 <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google 隐私政策</a>。"]},
+        {"t": "p", "v": "你可以随时在 Google Play 的「付款和订阅」里查看、管理这笔购买；卸载重装后，点应用内的「恢复购买」即可重新解锁。"}
+      ]},
+      {"h": "4. 数据共享与第三方", "blocks": [
+        {"t": "p", "v": "不共享。应用不向任何第三方发送你的记录、照片或使用行为。你主动使用「导出 PDF / TXT / Markdown」或「备份为 JSON」时，文件写到你选择的本地位置，是否分享由你决定。"}
+      ]},
+      {"h": "5. 数据保存与删除", "blocks": [
+        {"t": "ul", "items": [
+          "数据保存在本机，保留到你删除为止。",
+          "单条记录：在卡片上拔出（删除）即从数据库移除。",
+          "整个应用的数据：卸载应用即全部删除。删除不可恢复，请先用「备份数据」导出 JSON。",
+          "应用不做云端同步，因此没有「服务端副本」需要另行删除。"
+        ]}
+      ]},
+      {"h": "6. 儿童", "blocks": [
+        {"t": "p", "v": "本应用面向成年人及一般用户的工作记录场景，不面向 13 岁以下儿童，也不会有意收集儿童信息（应用本身不收集任何人的信息）。"}
+      ]},
+      {"h": "7. 你的权利", "blocks": [
+        {"t": "p", "v": "由于数据只在你设备上，访问、更正、导出、删除都可以在应用内直接完成，无需向我们提出申请，也无需等待处理。若你所在地区（如欧盟、英国、加州）的法律赋予你额外的数据权利，同样因为你设备上不存在我们持有的个人数据，这些权利已由「数据不出设备」这一设计本身满足。"}
+      ]},
+      {"h": "8. 政策变更", "blocks": [
+        {"t": "p", "v": "若将来应用增加需要联网的功能（例如云同步），我们会在本页更新政策并在应用内提示，重大变更会要求你重新确认后才启用。"}
+      ]},
+      {"h": "9. 联系方式", "blocks": [
+        {"t": "p", "v": "任何隐私相关的问题、疑问或投诉，请发邮件至 <a href=\"mailto:__EMAIL__\">__EMAIL__</a>。我们通常在 7 个工作日内回复。"}
+      ]}
+    ],
+    "footer": "图钉日志（Pin Log）· 本页可离线保存，也可在应用「设置 → 隐私政策」中随时打开。"
+  },
+  "en": {
+    "file": "en.html",
+    "html_lang": "en",
+    "label": "English",
+    "title": "Pin Log · Privacy Policy",
+    "h1": "Pin Log Privacy Policy",
+    "sub": "Effective 6 December 2026 · App: Pin Log (package com.worklog.app.side)",
+    "note": "In one line: <strong>your notes and photos stay on your own phone.</strong> We do not upload, collect or share them, and there is no account.",
+    "sections": [
+      {"h": "1. Data we collect", "blocks": [
+        {"t": "p", "v": "None. The app has no server, no sign-in, and no analytics, advertising or third-party tracking SDKs. Every note, photo and project name you create is stored in the app's local database on your device."}
+      ]},
+      {"h": "2. Device capabilities the app uses", "blocks": [
+        {"t": "table", "rows": [
+          ["Camera", "Only when you tap “Take photo”: the system camera takes one picture and the image is stored locally with your note. The app does not hold the camera permission and never shoots in the background."],
+          ["Photos / files", "Only when you tap “Gallery”: the system photo picker returns the images you choose. The app does not request access to your whole gallery or storage."],
+          ["Notifications", "Only for the daily reminder you switch on yourself. You can turn it off in system settings at any time."],
+          ["Exact alarms", "So the daily reminder fires on time. If the system withholds it, the reminder degrades to within a few minutes."],
+          ["Vibration", "A short haptic tick when you toggle a favourite; you can disable it in system settings."]
+        ]}
+      ]},
+      {"h": "3. Network and payments", "blocks": [
+        {"t": "p", "v": "The app makes no network request except for the following:"},
+        {"t": "ul", "items": ["<strong>Pro unlock (one-time in-app purchase)</strong> — the payment is processed by Google Play. The app only asks Google Play whether the item has been purchased and what the localised price is, in order to unlock Pro. We never see or store your payment details (card number, billing address, etc.). That processing is covered by the <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google Privacy Policy</a>."]},
+        {"t": "p", "v": "You can review or manage the purchase in Google Play → Payments &amp; subscriptions. After reinstalling, tap “Restore purchase” in the app to unlock Pro again."}
+      ]},
+      {"h": "4. Sharing and third parties", "blocks": [
+        {"t": "p", "v": "None. No notes, photos or usage data are sent to any third party. When you use “Export PDF / TXT / Markdown” or “Back up as JSON”, the file is written to a location you pick, and sharing it is entirely your decision."}
+      ]},
+      {"h": "5. Retention and deletion", "blocks": [
+        {"t": "ul", "items": [
+          "Data lives on your device and stays until you delete it.",
+          "A single note: pull (delete) the card and it is removed from the database.",
+          "Everything: uninstall the app. Deletion is irreversible, so export a JSON backup first.",
+          "The app does not sync to any cloud, so there is no server-side copy to erase."
+        ]}
+      ]},
+      {"h": "6. Children", "blocks": [
+        {"t": "p", "v": "Pin Log is a work log for adults and general users. It is not directed to children under 13 and does not knowingly collect information from children — the app collects no one's information at all."}
+      ]},
+      {"h": "7. Your rights", "blocks": [
+        {"t": "p", "v": "Because the data only exists on your device, access, correction, export and deletion are all done inside the app — no request to us and no waiting period is needed. If your local law (EU/UK GDPR, CCPA, etc.) grants further rights, they are satisfied by design: we hold no personal data about you."}
+      ]},
+      {"h": "8. Changes", "blocks": [
+        {"t": "p", "v": "If a future version adds something that needs the network (for example cloud sync), this page will be updated and the app will tell you; material changes will require your fresh consent before they take effect."}
+      ]},
+      {"h": "9. Contact", "blocks": [
+        {"t": "p", "v": "Questions, concerns or complaints about privacy: <a href=\"mailto:__EMAIL__\">__EMAIL__</a>. We normally reply within 7 business days."}
+      ]}
+    ],
+    "footer": "Pin Log · This page can be saved offline, and is also reachable in the app at Settings → Privacy policy."
+  },
+  "ja": {
+    "file": "ja.html",
+    "html_lang": "ja",
+    "label": "日本語",
+    "title": "Pin Log · プライバシーポリシー",
+    "h1": "Pin Log プライバシーポリシー",
+    "sub": "発効日：2026 年 12 月 6 日 · 対象アプリ：Pin Log（パッケージ名 com.worklog.app.side）",
+    "note": "ひと言で：<strong>メモと写真は、あなたのスマートフォンの中だけに残ります。</strong>当方はアップロードも収集も共有もせず、アカウント制度もありません。",
+    "sections": [
+      {"h": "1. 収集する情報", "blocks": [
+        {"t": "p", "v": "ありません。本アプリにはサーバーもアカウントもなく、解析・広告・第三者トラッキングの SDK も含まれていません。作成したメモ、写真、プロジェクト名はすべて、端末内のアプリ専用ローカルデータベースに保存されます。"}
+      ]},
+      {"h": "2. アプリが利用する端末機能", "blocks": [
+        {"t": "table", "rows": [
+          ["カメラ", "「撮影」を自分で押したときだけシステムカメラを呼び出して 1 枚撮影し、その画像はメモと一緒に端末内へ保存します。カメラ権限は保持せず、バックグラウンドで撮影することもありません。"],
+          ["写真・ファイル", "「アルバム」を自分で押したときだけ、システムの写真選択画面で選んだ画像を受け取ります。アルバム全体やストレージへのアクセス権限は要求しません。"],
+          ["通知", "自分でオンにした「毎日のリマインダー」にのみ使用します。システム設定でいつでもオフにできます。"],
+          ["正確なアラーム", "毎日のリマインダーをできるだけ時刻どおりに鳴らすためです。システムが許可しない場合は、数分以内の幅のある時刻になります。"],
+          ["振動", "お気に入り切り替え時の短い触覚フィードバックです。システム設定で無効にできます。"]
+        ]}
+      ]},
+      {"h": "3. 通信と支払い", "blocks": [
+        {"t": "p", "v": "次の 1 点を除き、本アプリは一切の通信を行いません："},
+        {"t": "ul", "items": ["<strong>Pro の解放（買い切りのアプリ内課金）</strong>：支払いは Google Play が処理します。本アプリは Pro を解放するかどうかの判断のために、「この商品を購入済みか」と「現地通貨での価格」だけを Google Play に問い合わせます。支払い情報（カード番号、請求先住所など）を取得・保存することはありません。この処理には <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google プライバシーポリシー</a> が適用されます。"]},
+        {"t": "p", "v": "購入の確認・管理は Google Play の「お支払いと定期購入」からいつでも行えます。再インストール後は、アプリ内の「購入を復元」を押すと Pro が再び有効になります。"}
+      ]},
+      {"h": "4. 第三者提供", "blocks": [
+        {"t": "p", "v": "ありません。メモ、写真、利用状況を第三者へ送信することはありません。「PDF / TXT / Markdown で書き出す」または「JSON でバックアップ」を使った場合、ファイルはご自身が選んだ端末内の場所へ書き出され、共有するかどうかはご自身の判断です。"}
+      ]},
+      {"h": "5. 保存期間と削除", "blocks": [
+        {"t": "ul", "items": [
+          "データは端末内に保存され、ご自身が削除するまで残ります。",
+          "1 件のメモ：カードを引き抜く（削除）とデータベースから消えます。",
+          "すべてのデータ：アプリをアンインストールすると全削除されます。削除は取り消せないため、事前に「データをバックアップ」で JSON を書き出してください。",
+          "クラウド同期は行わないため、別途消すべき「サーバー側の複製」は存在しません。"
+        ]}
+      ]},
+      {"h": "6. お子さまについて", "blocks": [
+        {"t": "p", "v": "本アプリは成人および一般利用者の業務記録を対象としており、13 歳未満の児童を対象としていません。児童の情報を意図的に収集することもありません（そもそも誰の情報も収集しません）。"}
+      ]},
+      {"h": "7. あなたの権利", "blocks": [
+        {"t": "p", "v": "データは端末内にのみ存在するため、閲覧・訂正・書き出し・削除はすべてアプリ内で完結し、当方への申請も待ち時間も不要です。EU・英国の GDPR や CCPA など地域の法令が追加の権利を定めている場合も、当方が個人データを保有しないという設計上、それらの権利はすでに満たされています。"}
+      ]},
+      {"h": "8. ポリシーの変更", "blocks": [
+        {"t": "p", "v": "将来、通信を必要とする機能（クラウド同期など）を追加する場合は、本ページを更新しアプリ内でもお知らせします。重要な変更は、改めて同意いただいたうえで有効になります。"}
+      ]},
+      {"h": "9. お問い合わせ", "blocks": [
+        {"t": "p", "v": "プライバシーに関するご質問・ご懸念・苦情は <a href=\"mailto:__EMAIL__\">__EMAIL__</a> までメールでご連絡ください。通常 7 営業日以内に返信します。"}
+      ]}
+    ],
+    "footer": "Pin Log · 本ページはオフライン保存もでき、アプリの「設定 → プライバシーポリシー」からいつでも開けます。"
+  },
+  "ko": {
+    "file": "ko.html",
+    "html_lang": "ko",
+    "label": "한국어",
+    "title": "Pin Log · 개인정보 처리방침",
+    "h1": "Pin Log 개인정보 처리방침",
+    "sub": "시행일: 2026년 12월 6일 · 대상 앱: Pin Log (패키지명 com.worklog.app.side)",
+    "note": "한 줄 요약: <strong>메모와 사진은 오직 사용자의 휴대폰에만 남습니다.</strong> 업로드하지 않고, 수집하지 않고, 공유하지 않으며, 계정도 없습니다.",
+    "sections": [
+      {"h": "1. 수집하는 정보", "blocks": [
+        {"t": "p", "v": "없습니다. 이 앱에는 서버도, 로그인도, 분석·광고·제3자 추적 SDK도 없습니다. 작성한 기록, 사진, 프로젝트 이름은 모두 기기 내부의 앱 전용 로컬 데이터베이스에 저장됩니다."}
+      ]},
+      {"h": "2. 앱이 사용하는 기기 기능", "blocks": [
+        {"t": "table", "rows": [
+          ["카메라", "사용자가 직접 「촬영」을 눌렀을 때만 시스템 카메라로 한 장을 찍고, 그 사진은 기록과 함께 기기에 저장됩니다. 카메라 권한을 보유하지 않으며 백그라운드에서 촬영하지 않습니다."],
+          ["사진 / 파일", "사용자가 직접 「앨범」을 눌렀을 때만 시스템 사진 선택기를 통해 선택한 이미지를 받습니다. 앨범 전체나 저장소에 대한 접근 권한은 요청하지 않습니다."],
+          ["알림", "사용자가 직접 켠 「매일 알림」에만 사용됩니다. 시스템 설정에서 언제든 끌 수 있습니다."],
+          ["정확한 알람", "매일 알림이 최대한 정시에 울리도록 하기 위해서입니다. 시스템이 허용하지 않으면 몇 분 이내의 대략적인 시각으로 동작합니다."],
+          ["진동", "즐겨찾기 전환 시의 짧은 촉각 피드백이며, 시스템 설정에서 끌 수 있습니다."]
+        ]}
+      ]},
+      {"h": "3. 네트워크와 결제", "blocks": [
+        {"t": "p", "v": "다음 한 가지를 제외하고 앱은 어떤 네트워크 요청도 하지 않습니다:"},
+        {"t": "ul", "items": ["<strong>Pro 잠금 해제(1회성 인앱 결제)</strong> — 결제는 Google Play가 처리합니다. 앱은 Pro 잠금 해제 여부를 판단하기 위해 「이 상품을 구매했는지」와 「현지 통화 가격」만 Google Play에 조회합니다. 카드 번호, 청구지 주소 등 결제 정보는 확인하거나 저장하지 않습니다. 이 처리에는 <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google 개인정보처리방침</a>이 적용됩니다."]},
+        {"t": "p", "v": "구매 내역은 Google Play의 「결제 및 정기 결제」에서 언제든 확인·관리할 수 있습니다. 재설치 후 앱의 「구매 복원」을 누르면 Pro가 다시 활성화됩니다."}
+      ]},
+      {"h": "4. 제3자 제공", "blocks": [
+        {"t": "p", "v": "없습니다. 기록, 사진, 이용 정보를 어떤 제3자에게도 전송하지 않습니다. 「PDF / TXT / Markdown 내보내기」 또는 「JSON으로 백업」을 사용하면 파일은 사용자가 선택한 기기 내 위치에 저장되며, 공유 여부는 전적으로 사용자의 결정입니다."}
+      ]},
+      {"h": "5. 보관과 삭제", "blocks": [
+        {"t": "ul", "items": [
+          "데이터는 기기에 저장되며 사용자가 삭제할 때까지 유지됩니다.",
+          "개별 기록: 카드를 뽑아(삭제) 내면 데이터베이스에서 제거됩니다.",
+          "전체 데이터: 앱을 삭제하면 모두 사라집니다. 삭제는 되돌릴 수 없으니 먼저 「데이터 백업」으로 JSON을 내보내세요.",
+          "클라우드 동기화를 하지 않으므로 별도로 지울 서버 사본은 없습니다."
+        ]}
+      ]},
+      {"h": "6. 아동", "blocks": [
+        {"t": "p", "v": "이 앱은 성인 및 일반 사용자의 업무 기록을 위한 것이며, 만 13세 미만 아동을 대상으로 하지 않습니다. 아동의 정보를 의도적으로 수집하지도 않습니다(애초에 누구의 정보도 수집하지 않습니다)."}
+      ]},
+      {"h": "7. 사용자의 권리", "blocks": [
+        {"t": "p", "v": "데이터가 기기에만 존재하므로 열람·정정·내보내기·삭제는 모두 앱 안에서 바로 처리되며, 별도 신청이나 대기 시간이 필요하지 않습니다. EU·영국 GDPR, CCPA 등 지역 법령이 추가 권리를 정하고 있더라도, 당사가 개인정보를 보유하지 않는 설계 자체로 이미 충족됩니다."}
+      ]},
+      {"h": "8. 방침의 변경", "blocks": [
+        {"t": "p", "v": "향후 네트워크가 필요한 기능(예: 클라우드 동기화)을 추가하면 이 페이지를 갱신하고 앱에서도 알려 드립니다. 중요한 변경은 다시 동의를 받은 뒤 적용됩니다."}
+      ]},
+      {"h": "9. 문의", "blocks": [
+        {"t": "p", "v": "개인정보 관련 문의·우려·불만은 <a href=\"mailto:__EMAIL__\">__EMAIL__</a>로 보내 주세요. 보통 영업일 기준 7일 이내에 답변드립니다."}
+      ]}
+    ],
+    "footer": "Pin Log · 이 페이지는 오프라인으로 저장할 수 있으며, 앱의 「설정 → 개인정보 처리방침」에서 언제든 열 수 있습니다."
+  },
+  "de": {
+    "file": "de.html",
+    "html_lang": "de",
+    "label": "Deutsch",
+    "title": "Pin Log · Datenschutzerklärung",
+    "h1": "Pin Log Datenschutzerklärung",
+    "sub": "Gültig ab 6. Dezember 2026 · App: Pin Log (Paketname com.worklog.app.side)",
+    "note": "In einem Satz: <strong>Ihre Notizen und Fotos bleiben auf Ihrem eigenen Smartphone.</strong> Wir laden nichts hoch, erheben nichts und geben nichts weiter – es gibt auch kein Benutzerkonto.",
+    "sections": [
+      {"h": "1. Welche Daten wir erheben", "blocks": [
+        {"t": "p", "v": "Keine. Die App hat keinen Server, keine Anmeldung und keine Analyse-, Werbe- oder Tracking-SDKs von Drittanbietern. Jede Notiz, jedes Foto und jeder Projektname wird in der lokalen Datenbank der App auf Ihrem Gerät gespeichert."}
+      ]},
+      {"h": "2. Welche Gerätefunktionen die App nutzt", "blocks": [
+        {"t": "table", "rows": [
+          ["Kamera", "Nur wenn Sie selbst auf «Foto aufnehmen» tippen: Die Systemkamera nimmt ein Bild auf, das zusammen mit der Notiz lokal gespeichert wird. Die App hält keine Kameraberechtigung und fotografiert nie im Hintergrund."],
+          ["Fotos / Dateien", "Nur wenn Sie selbst auf «Galerie» tippen: Die Systemauswahl gibt die von Ihnen gewählten Bilder zurück. Ein Zugriff auf die gesamte Galerie oder den Speicher wird nicht angefordert."],
+          ["Benachrichtigungen", "Nur für die von Ihnen selbst aktivierte tägliche Erinnerung. Sie können sie jederzeit in den Systemeinstellungen abschalten."],
+          ["Exakte Alarme", "Damit die tägliche Erinnerung pünktlich ausgelöst wird. Erlaubt das System dies nicht, verschiebt sich die Erinnerung um einige Minuten."],
+          ["Vibration", "Ein kurzes haptisches Feedback beim Umschalten eines Favoriten; in den Systemeinstellungen abschaltbar."]
+        ]}
+      ]},
+      {"h": "3. Netzwerk und Zahlungen", "blocks": [
+        {"t": "p", "v": "Abgesehen vom folgenden Punkt stellt die App keine Netzwerkanfragen:"},
+        {"t": "ul", "items": ["<strong>Pro-Freischaltung (einmaliger In-App-Kauf)</strong> — die Zahlung wird von Google Play abgewickelt. Die App fragt bei Google Play lediglich ab, ob der Artikel gekauft wurde und wie der lokalisierte Preis lautet, um Pro freizuschalten. Zahlungsdaten (Kartennummer, Rechnungsadresse usw.) sehen wir nicht und speichern wir nicht. Für diese Verarbeitung gilt die <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Datenschutzerklärung von Google</a>."]},
+        {"t": "p", "v": "Sie können den Kauf jederzeit in Google Play unter «Zahlungen und Abos» einsehen und verwalten. Nach einer Neuinstallation genügt in der App ein Tippen auf «Kauf wiederherstellen», um Pro erneut freizuschalten."}
+      ]},
+      {"h": "4. Weitergabe an Dritte", "blocks": [
+        {"t": "p", "v": "Keine. Notizen, Fotos und Nutzungsverhalten werden an keine Dritten gesendet. Bei «PDF / TXT / Markdown exportieren» oder «Als JSON sichern» wird die Datei an einen von Ihnen gewählten Ort auf dem Gerät geschrieben; über eine Weitergabe entscheiden allein Sie."}
+      ]},
+      {"h": "5. Speicherdauer und Löschung", "blocks": [
+        {"t": "ul", "items": [
+          "Die Daten liegen auf Ihrem Gerät und bleiben, bis Sie sie löschen.",
+          "Eine einzelne Notiz: Karte herausziehen (löschen) entfernt sie aus der Datenbank.",
+          "Alles: Deinstallieren Sie die App. Das Löschen ist endgültig – exportieren Sie vorher eine JSON-Sicherung.",
+          "Die App synchronisiert nicht in eine Cloud; es gibt daher keine serverseitige Kopie, die zusätzlich gelöscht werden müsste."
+        ]}
+      ]},
+      {"h": "6. Kinder", "blocks": [
+        {"t": "p", "v": "Pin Log ist ein Arbeitsprotokoll für Erwachsene und allgemeine Nutzer. Es richtet sich nicht an Kinder unter 13 Jahren und erhebt wissentlich keine Daten von Kindern – die App erhebt überhaupt keine Daten von Personen."}
+      ]},
+      {"h": "7. Ihre Rechte", "blocks": [
+        {"t": "p", "v": "Da die Daten ausschließlich auf Ihrem Gerät liegen, erledigen Sie Auskunft, Berichtigung, Export und Löschung direkt in der App – ohne Antrag bei uns und ohne Wartezeit. Gewährt Ihr lokales Recht (DSGVO in EU/UK, CCPA usw.) weitere Rechte, sind diese durch das Design bereits erfüllt: Wir halten keine personenbezogenen Daten über Sie."}
+      ]},
+      {"h": "8. Änderungen", "blocks": [
+        {"t": "p", "v": "Sollte eine künftige Version Funktionen mit Netzwerkzugriff hinzufügen (etwa Cloud-Synchronisierung), wird diese Seite aktualisiert und die App informiert Sie; wesentliche Änderungen treten erst nach Ihrer erneuten Zustimmung in Kraft."}
+      ]},
+      {"h": "9. Kontakt", "blocks": [
+        {"t": "p", "v": "Fragen, Anliegen oder Beschwerden zum Datenschutz: <a href=\"mailto:__EMAIL__\">__EMAIL__</a>. Wir antworten in der Regel innerhalb von 7 Werktagen."}
+      ]}
+    ],
+    "footer": "Pin Log · Diese Seite lässt sich offline speichern und ist in der App jederzeit unter Einstellungen → Datenschutzerklärung erreichbar."
+  },
+  "es": {
+    "file": "es.html",
+    "html_lang": "es",
+    "label": "Español",
+    "title": "Pin Log · Política de privacidad",
+    "h1": "Política de privacidad de Pin Log",
+    "sub": "Vigente desde el 6 de diciembre de 2026 · Aplicación: Pin Log (paquete com.worklog.app.side)",
+    "note": "En una frase: <strong>tus notas y fotos se quedan en tu propio teléfono.</strong> No las subimos, no las recopilamos, no las compartimos y no hay cuentas.",
+    "sections": [
+      {"h": "1. Qué datos recopilamos", "blocks": [
+        {"t": "p", "v": "Ninguno. La aplicación no tiene servidor, ni inicio de sesión, ni SDK de analítica, publicidad o seguimiento de terceros. Cada nota, foto y nombre de proyecto se guarda en la base de datos local de la aplicación, en tu dispositivo."}
+      ]},
+      {"h": "2. Funciones del dispositivo que usa la aplicación", "blocks": [
+        {"t": "table", "rows": [
+          ["Cámara", "Solo cuando tú pulsas «Hacer foto»: la cámara del sistema toma una imagen y se guarda localmente junto a la nota. La aplicación no retiene el permiso de cámara ni fotografía en segundo plano."],
+          ["Fotos / archivos", "Solo cuando tú pulsas «Galería»: el selector de fotos del sistema devuelve las imágenes que elijas. No se solicita acceso a toda la galería ni al almacenamiento."],
+          ["Notificaciones", "Solo para el recordatorio diario que tú mismo activas. Puedes desactivarlo en los ajustes del sistema cuando quieras."],
+          ["Alarmas exactas", "Para que el recordatorio diario suene a su hora. Si el sistema no lo permite, el aviso se desplaza unos minutos."],
+          ["Vibración", "Una breve respuesta háptica al marcar un favorito; se puede desactivar en los ajustes del sistema."]
+        ]}
+      ]},
+      {"h": "3. Red y pagos", "blocks": [
+        {"t": "p", "v": "Salvo por el punto siguiente, la aplicación no realiza ninguna petición de red:"},
+        {"t": "ul", "items": ["<strong>Desbloqueo Pro (compra única dentro de la app)</strong>: el pago lo procesa Google Play. La aplicación solo consulta a Google Play si el artículo ya se compró y cuál es el precio localizado, para decidir si desbloquea Pro. Nunca vemos ni almacenamos tus datos de pago (número de tarjeta, dirección de facturación, etc.). Ese tratamiento se rige por la <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Política de privacidad de Google</a>."]},
+        {"t": "p", "v": "Puedes consultar y gestionar la compra en Google Play → Pagos y suscripciones. Tras reinstalar, pulsa «Restaurar compra» en la aplicación para volver a desbloquear Pro."}
+      ]},
+      {"h": "4. Cesión a terceros", "blocks": [
+        {"t": "p", "v": "Ninguna. No se envían notas, fotos ni datos de uso a terceros. Cuando usas «Exportar PDF / TXT / Markdown» o «Copia de seguridad en JSON», el archivo se escribe en la ubicación que elijas y compartirlo es decisión tuya."}
+      ]},
+      {"h": "5. Conservación y eliminación", "blocks": [
+        {"t": "ul", "items": [
+          "Los datos residen en tu dispositivo y permanecen hasta que tú los borres.",
+          "Una nota: al retirar (eliminar) la tarjeta desaparece de la base de datos.",
+          "Todo: desinstala la aplicación. El borrado es irreversible, así que exporta antes una copia en JSON.",
+          "La aplicación no sincroniza con ninguna nube, por lo que no existe una copia en servidor que haya que borrar aparte."
+        ]}
+      ]},
+      {"h": "6. Menores", "blocks": [
+        {"t": "p", "v": "Pin Log es un registro de trabajo para personas adultas y público general. No está dirigida a menores de 13 años y no recopila conscientemente información de menores; de hecho, no recopila información de nadie."}
+      ]},
+      {"h": "7. Tus derechos", "blocks": [
+        {"t": "p", "v": "Como los datos solo existen en tu dispositivo, el acceso, la rectificación, la exportación y la supresión se realizan dentro de la aplicación, sin solicitud previa ni espera. Si tu legislación local (RGPD de la UE/Reino Unido, CCPA, etc.) reconoce otros derechos, quedan satisfechos por diseño: no conservamos datos personales tuyos."}
+      ]},
+      {"h": "8. Cambios", "blocks": [
+        {"t": "p", "v": "Si una versión futura añade funciones que requieran red (por ejemplo, sincronización en la nube), actualizaremos esta página y te avisaremos en la aplicación; los cambios importantes exigirán tu consentimiento de nuevo antes de aplicarse."}
+      ]},
+      {"h": "9. Contacto", "blocks": [
+        {"t": "p", "v": "Dudas, inquietudes o reclamaciones sobre privacidad: <a href=\"mailto:__EMAIL__\">__EMAIL__</a>. Solemos responder en un plazo de 7 días hábiles."}
+      ]}
+    ],
+    "footer": "Pin Log · Esta página puede guardarse sin conexión y también se abre desde la aplicación en Ajustes → Política de privacidad."
+  },
+  "pt": {
+    "file": "pt.html",
+    "html_lang": "pt",
+    "label": "Português",
+    "title": "Pin Log · Política de privacidade",
+    "h1": "Política de privacidade do Pin Log",
+    "sub": "Em vigor desde 6 de dezembro de 2026 · Aplicativo: Pin Log (pacote com.worklog.app.side)",
+    "note": "Em uma frase: <strong>suas notas e fotos ficam no seu próprio celular.</strong> Não enviamos, não coletamos, não compartilhamos e não há conta.",
+    "sections": [
+      {"h": "1. Quais dados coletamos", "blocks": [
+        {"t": "p", "v": "Nenhum. O aplicativo não tem servidor, nem login, nem SDK de análise, publicidade ou rastreamento de terceiros. Cada nota, foto e nome de projeto é gravado no banco de dados local do aplicativo, no seu aparelho."}
+      ]},
+      {"h": "2. Recursos do aparelho que o aplicativo usa", "blocks": [
+        {"t": "table", "rows": [
+          ["Câmera", "Só quando você toca em «Tirar foto»: a câmera do sistema faz uma imagem e ela é gravada localmente junto da nota. O aplicativo não mantém a permissão de câmera e nunca fotografa em segundo plano."],
+          ["Fotos / arquivos", "Só quando você toca em «Galeria»: o seletor de fotos do sistema devolve as imagens escolhidas. Não pedimos acesso à galeria inteira nem ao armazenamento."],
+          ["Notificações", "Apenas para o lembrete diário que você mesmo ativa. Pode desligá-lo nas configurações do sistema a qualquer momento."],
+          ["Alarmes exatos", "Para o lembrete diário tocar na hora certa. Se o sistema não permitir, o aviso varia em alguns minutos."],
+          ["Vibração", "Um breve retorno tátil ao marcar um favorito; pode ser desativado nas configurações do sistema."]
+        ]}
+      ]},
+      {"h": "3. Rede e pagamentos", "blocks": [
+        {"t": "p", "v": "Exceto pelo item abaixo, o aplicativo não faz nenhuma requisição de rede:"},
+        {"t": "ul", "items": ["<strong>Desbloqueio Pro (compra única no aplicativo)</strong> — o pagamento é processado pelo Google Play. O aplicativo apenas pergunta ao Google Play se o item já foi comprado e qual é o preço localizado, para decidir se desbloqueia o Pro. Nunca vemos nem armazenamos seus dados de pagamento (número do cartão, endereço de cobrança etc.). Esse tratamento segue a <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Política de Privacidade do Google</a>."]},
+        {"t": "p", "v": "Você pode ver e gerenciar a compra em Google Play → Pagamentos e assinaturas. Após reinstalar, toque em «Restaurar compra» no aplicativo para desbloquear o Pro novamente."}
+      ]},
+      {"h": "4. Compartilhamento com terceiros", "blocks": [
+        {"t": "p", "v": "Nenhum. Notas, fotos e dados de uso não são enviados a terceiros. Ao usar «Exportar PDF / TXT / Markdown» ou «Backup em JSON», o arquivo é gravado no local que você escolher, e compartilhá-lo é decisão sua."}
+      ]},
+      {"h": "5. Retenção e exclusão", "blocks": [
+        {"t": "ul", "items": [
+          "Os dados ficam no seu aparelho e permanecem até você excluí-los.",
+          "Uma nota: ao puxar (excluir) o cartão, ela sai do banco de dados.",
+          "Tudo: desinstale o aplicativo. A exclusão é irreversível, então exporte um backup em JSON antes.",
+          "O aplicativo não sincroniza com nuvem, portanto não existe cópia no servidor para apagar à parte."
+        ]}
+      ]},
+      {"h": "6. Crianças", "blocks": [
+        {"t": "p", "v": "O Pin Log é um diário de obra/trabalho para adultos e público geral. Não é direcionado a menores de 13 anos e não coleta intencionalmente informações de crianças — na verdade, não coleta informação de ninguém."}
+      ]},
+      {"h": "7. Seus direitos", "blocks": [
+        {"t": "p", "v": "Como os dados existem apenas no seu aparelho, acesso, correção, exportação e exclusão são feitos dentro do aplicativo, sem pedido a nós e sem espera. Se a lei local (GDPR da UE/Reino Unido, CCPA etc.) prevê direitos adicionais, eles já são atendidos pelo próprio desenho: não mantemos dados pessoais seus."}
+      ]},
+      {"h": "8. Mudanças", "blocks": [
+        {"t": "p", "v": "Se uma versão futura adicionar recursos que exijam rede (por exemplo, sincronização na nuvem), esta página será atualizada e o aplicativo avisará; mudanças relevantes só valerão após novo consentimento."}
+      ]},
+      {"h": "9. Contato", "blocks": [
+        {"t": "p", "v": "Dúvidas, preocupações ou reclamações sobre privacidade: <a href=\"mailto:__EMAIL__\">__EMAIL__</a>. Normalmente respondemos em até 7 dias úteis."}
+      ]}
+    ],
+    "footer": "Pin Log · Esta página pode ser salva offline e também é acessível no aplicativo em Ajustes → Política de privacidade."
+  },
+  "ru": {
+    "file": "ru.html",
+    "html_lang": "ru",
+    "label": "Русский",
+    "title": "Pin Log · Политика конфиденциальности",
+    "h1": "Политика конфиденциальности Pin Log",
+    "sub": "Действует с 6 декабря 2026 г. · Приложение: Pin Log (пакет com.worklog.app.side)",
+    "note": "Коротко: <strong>ваши записи и фотографии остаются только в вашем телефоне.</strong> Мы ничего не выгружаем, не собираем и не передаём; учётных записей нет.",
+    "sections": [
+      {"h": "1. Какие данные мы собираем", "blocks": [
+        {"t": "p", "v": "Никакие. В приложении нет сервера, входа в аккаунт, а также SDK аналитики, рекламы и стороннего трекинга. Каждая запись, фотография и название проекта сохраняются в локальной базе данных приложения на вашем устройстве."}
+      ]},
+      {"h": "2. Какие функции устройства использует приложение", "blocks": [
+        {"t": "table", "rows": [
+          ["Камера", "Только когда вы сами нажимаете «Сделать фото»: системная камера делает снимок, и он сохраняется локально вместе с записью. Приложение не удерживает разрешение на камеру и никогда не снимает в фоне."],
+          ["Фото / файлы", "Только когда вы сами нажимаете «Галерея»: системный выборщик возвращает выбранные вами изображения. Доступ ко всей галерее или хранилищу не запрашивается."],
+          ["Уведомления", "Только для ежедневного напоминания, которое вы включаете сами. Его можно отключить в настройках системы в любой момент."],
+          ["Точные будильники", "Чтобы ежедневное напоминание срабатывало вовремя. Если система этого не разрешает, напоминание сдвигается на несколько минут."],
+          ["Вибрация", "Короткий тактильный отклик при добавлении в избранное; отключается в настройках системы."]
+        ]}
+      ]},
+      {"h": "3. Сеть и платежи", "blocks": [
+        {"t": "p", "v": "За исключением пункта ниже, приложение не выполняет никаких сетевых запросов:"},
+        {"t": "ul", "items": ["<strong>Разблокировка Pro (разовая покупка в приложении)</strong> — платёж обрабатывает Google Play. Приложение запрашивает у Google Play только то, куплен ли товар и какова цена в местной валюте, чтобы решить, разблокировать ли Pro. Мы не видим и не храним ваши платёжные данные (номер карты, адрес выставления счёта и т. п.). К этой обработке применяется <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Политика конфиденциальности Google</a>."]},
+        {"t": "p", "v": "Просмотреть покупку и управлять ею можно в Google Play → Платежи и подписки. После переустановки нажмите в приложении «Восстановить покупку», чтобы снова разблокировать Pro."}
+      ]},
+      {"h": "4. Передача третьим лицам", "blocks": [
+        {"t": "p", "v": "Отсутствует. Записи, фотографии и данные об использовании не передаются никаким третьим лицам. При использовании «Экспорт в PDF / TXT / Markdown» или «Резервная копия в JSON» файл сохраняется в выбранное вами место на устройстве, и решение о передаче принимаете вы."}
+      ]},
+      {"h": "5. Хранение и удаление", "blocks": [
+        {"t": "ul", "items": [
+          "Данные находятся на вашем устройстве и хранятся, пока вы их не удалите.",
+          "Отдельная запись: выдерните (удалите) карточку — она исчезнет из базы данных.",
+          "Все данные: удалите приложение. Удаление необратимо, поэтому сначала экспортируйте резервную копию в JSON.",
+          "Приложение не синхронизируется с облаком, поэтому серверной копии, которую нужно удалять отдельно, не существует."
+        ]}
+      ]},
+      {"h": "6. Дети", "blocks": [
+        {"t": "p", "v": "Pin Log — рабочий журнал для взрослых и широкой аудитории. Он не адресован детям младше 13 лет и не собирает сознательно сведения о детях: приложение вообще не собирает ничьих сведений."}
+      ]},
+      {"h": "7. Ваши права", "blocks": [
+        {"t": "p", "v": "Поскольку данные существуют только на вашем устройстве, доступ, исправление, экспорт и удаление выполняются прямо в приложении — без запроса к нам и без ожидания. Если местный закон (GDPR ЕС/Великобритании, CCPA и др.) даёт дополнительные права, они уже обеспечены самой архитектурой: мы не храним ваши персональные данные."}
+      ]},
+      {"h": "8. Изменения", "blocks": [
+        {"t": "p", "v": "Если в будущей версии появится функция, требующая сети (например, облачная синхронизация), эта страница будет обновлена, а приложение сообщит об этом; существенные изменения вступят в силу только после вашего повторного согласия."}
+      ]},
+      {"h": "9. Контакты", "blocks": [
+        {"t": "p", "v": "Вопросы, замечания и жалобы по конфиденциальности: <a href=\"mailto:__EMAIL__\">__EMAIL__</a>. Обычно мы отвечаем в течение 7 рабочих дней."}
+      ]}
+    ],
+    "footer": "Pin Log · Страницу можно сохранить офлайн; она также открывается в приложении: Настройки → Политика конфиденциальности."
+  },
+  "hi": {
+    "file": "hi.html",
+    "html_lang": "hi",
+    "label": "हिन्दी",
+    "title": "Pin Log · गोपनीयता नीति",
+    "h1": "Pin Log गोपनीयता नीति",
+    "sub": "प्रभावी: 6 दिसंबर 2026 · ऐप: Pin Log (पैकेज com.worklog.app.side)",
+    "note": "एक पंक्ति में: <strong>आपके नोट और फ़ोटो केवल आपके ही फ़ोन में रहते हैं।</strong> हम उन्हें अपलोड, एकत्र या साझा नहीं करते, और कोई खाता भी नहीं है।",
+    "sections": [
+      {"h": "1. हम कौन-सा डेटा एकत्र करते हैं", "blocks": [
+        {"t": "p", "v": "कोई नहीं। ऐप में कोई सर्वर, कोई लॉगिन और कोई एनालिटिक्स, विज्ञापन या तृतीय-पक्ष ट्रैकिंग SDK नहीं है। आपका हर नोट, फ़ोटो और प्रोजेक्ट नाम आपके डिवाइस पर ऐप के स्थानीय डेटाबेस में सहेजा जाता है।"}
+      ]},
+      {"h": "2. ऐप डिवाइस की कौन-सी क्षमताएँ उपयोग करता है", "blocks": [
+        {"t": "table", "rows": [
+          ["कैमरा", "केवल जब आप स्वयं \"फ़ोटो लें\" दबाते हैं: सिस्टम कैमरा एक तस्वीर लेता है और वह नोट के साथ डिवाइस में सहेजी जाती है। ऐप कैमरा अनुमति नहीं रखता और पृष्ठभूमि में कभी फ़ोटो नहीं लेता।"],
+          ["फ़ोटो / फ़ाइलें", "केवल जब आप स्वयं \"गैलरी\" दबाते हैं: सिस्टम फ़ोटो चयनकर्ता आपकी चुनी हुई छवियाँ लौटाता है। पूरी गैलरी या स्टोरेज तक पहुँच नहीं मांगी जाती।"],
+          ["सूचनाएँ", "केवल उस दैनिक अनुस्मारक के लिए जिसे आप स्वयं चालू करते हैं। इसे सिस्टम सेटिंग्स में कभी भी बंद किया जा सकता है।"],
+          ["सटीक अलार्म", "ताकि दैनिक अनुस्मारक समय पर बजे। यदि सिस्टम अनुमति न दे, तो अनुस्मारक कुछ मिनट के अंतर से बजेगा।"],
+          ["वाइब्रेशन", "पसंदीदा चालू/बंद करते समय एक छोटा स्पर्श-फ़ीडबैक; सिस्टम सेटिंग्स में बंद किया जा सकता है।"]
+        ]}
+      ]},
+      {"h": "3. नेटवर्क और भुगतान", "blocks": [
+        {"t": "p", "v": "नीचे दिए गए एक अपवाद के अलावा ऐप कोई नेटवर्क अनुरोध नहीं करता:"},
+        {"t": "ul", "items": ["<strong>Pro अनलॉक (एकमुश्त इन-ऐप ख़रीद)</strong> — भुगतान Google Play द्वारा संसाधित होता है। Pro अनलॉक करने के लिए ऐप केवल Google Play से पूछता है कि यह वस्तु ख़रीदी गई है या नहीं और स्थानीय मूल्य क्या है। हम आपकी भुगतान जानकारी (कार्ड नंबर, बिलिंग पता आदि) कभी नहीं देखते या सहेजते। उस प्रक्रिया पर <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Google गोपनीयता नीति</a> लागू होती है।"]},
+        {"t": "p", "v": "आप ख़रीद को Google Play → भुगतान और सदस्यताएँ में कभी भी देख और प्रबंधित कर सकते हैं। पुनः इंस्टॉल के बाद ऐप में \"ख़रीद बहाल करें\" दबाने पर Pro फिर अनलॉक हो जाएगा।"}
+      ]},
+      {"h": "4. तृतीय पक्ष के साथ साझा करना", "blocks": [
+        {"t": "p", "v": "कुछ भी नहीं। आपके नोट, फ़ोटो या उपयोग डेटा किसी तृतीय पक्ष को नहीं भेजे जाते। \"PDF / TXT / Markdown निर्यात\" या \"JSON में बैकअप\" का उपयोग करने पर फ़ाइल आपके चुने हुए स्थानीय फ़ोल्डर में लिखी जाती है, और उसे साझा करना पूरी तरह आपका निर्णय है।"}
+      ]},
+      {"h": "5. संग्रहण और विलोपन", "blocks": [
+        {"t": "ul", "items": [
+          "डेटा आपके डिवाइस पर रहता है और तब तक रहता है जब तक आप उसे हटाते नहीं।",
+          "एक नोट: कार्ड को खींचकर (हटाकर) डेटाबेस से हटा दें।",
+          "सब कुछ: ऐप अनइंस्टॉल करें। विलोपन अपरिवर्तनीय है, इसलिए पहले \"डेटा बैकअप\" से JSON निर्यात कर लें।",
+          "ऐप क्लाउड सिंक नहीं करता, इसलिए अलग से मिटाने के लिए कोई सर्वर-साइड प्रति नहीं है।"
+        ]}
+      ]},
+      {"h": "6. बच्चे", "blocks": [
+        {"t": "p", "v": "Pin Log वयस्कों और सामान्य उपयोगकर्ताओं के कार्य-रिकॉर्ड के लिए है। यह 13 वर्ष से कम उम्र के बच्चों के लिए नहीं है और बच्चों की जानकारी जानबूझकर एकत्र नहीं करता — दरअसल ऐप किसी की भी जानकारी एकत्र नहीं करता।"}
+      ]},
+      {"h": "7. आपके अधिकार", "blocks": [
+        {"t": "p", "v": "चूँकि डेटा केवल आपके डिवाइस पर है, देखना, सुधारना, निर्यात करना और हटाना सब कुछ ऐप के भीतर ही हो जाता है — हमसे अनुरोध या प्रतीक्षा की आवश्यकता नहीं। यदि आपका स्थानीय कानून (EU/UK GDPR, CCPA आदि) अतिरिक्त अधिकार देता है, तो वे डिज़ाइन से ही पूरे होते हैं: हमारे पास आपका कोई व्यक्तिगत डेटा नहीं है।"}
+      ]},
+      {"h": "8. नीति में बदलाव", "blocks": [
+        {"t": "p", "v": "यदि भविष्य के संस्करण में नेटवर्क आवश्यक करने वाली कोई सुविधा (जैसे क्लाउड सिंक) जोड़ी जाती है, तो यह पृष्ठ अद्यतन किया जाएगा और ऐप सूचित करेगा; महत्वपूर्ण बदलाव आपकी नई सहमति के बाद ही लागू होंगे।"}
+      ]},
+      {"h": "9. संपर्क", "blocks": [
+        {"t": "p", "v": "गोपनीयता से जुड़े प्रश्न, चिंता या शिकायत: <a href=\"mailto:__EMAIL__\">__EMAIL__</a> पर ईमेल करें। हम सामान्यतः 7 कार्यदिवसों में उत्तर देते हैं।"}
+      ]}
+    ],
+    "footer": "Pin Log · यह पृष्ठ ऑफ़लाइन सहेजा जा सकता है और ऐप में सेटिंग्स → गोपनीयता नीति से भी खुलता है।"
+  },
+  "id": {
+    "file": "id.html",
+    "html_lang": "id",
+    "label": "Bahasa Indonesia",
+    "title": "Pin Log · Kebijakan Privasi",
+    "h1": "Kebijakan Privasi Pin Log",
+    "sub": "Berlaku 6 Desember 2026 · Aplikasi: Pin Log (paket com.worklog.app.side)",
+    "note": "Singkatnya: <strong>catatan dan foto Anda hanya tersimpan di ponsel Anda sendiri.</strong> Kami tidak mengunggah, tidak mengumpulkan, tidak membagikan, dan tidak ada akun.",
+    "sections": [
+      {"h": "1. Data yang kami kumpulkan", "blocks": [
+        {"t": "p", "v": "Tidak ada. Aplikasi tidak memiliki server, tidak ada login, dan tidak memuat SDK analitik, iklan, atau pelacakan pihak ketiga. Setiap catatan, foto, dan nama proyek disimpan di basis data lokal aplikasi pada perangkat Anda."}
+      ]},
+      {"h": "2. Kemampuan perangkat yang dipakai aplikasi", "blocks": [
+        {"t": "table", "rows": [
+          ["Kamera", "Hanya saat Anda sendiri menekan «Ambil foto»: kamera sistem mengambil satu gambar dan gambarnya disimpan lokal bersama catatan. Aplikasi tidak memegang izin kamera dan tidak pernah memotret di latar belakang."],
+          ["Foto / berkas", "Hanya saat Anda sendiri menekan «Galeri»: pemilih foto sistem mengembalikan gambar yang Anda pilih. Aplikasi tidak meminta akses ke seluruh galeri atau penyimpanan."],
+          ["Notifikasi", "Hanya untuk pengingat harian yang Anda aktifkan sendiri. Dapat dimatikan di pengaturan sistem kapan saja."],
+          ["Alarm presisi", "Agar pengingat harian berbunyi tepat waktu. Jika sistem tidak mengizinkan, pengingat bergeser beberapa menit."],
+          ["Getaran", "Umpan balik haptik singkat saat menandai favorit; dapat dimatikan di pengaturan sistem."]
+        ]}
+      ]},
+      {"h": "3. Jaringan dan pembayaran", "blocks": [
+        {"t": "p", "v": "Selain satu hal berikut, aplikasi tidak melakukan permintaan jaringan apa pun:"},
+        {"t": "ul", "items": ["<strong>Buka Pro (pembelian dalam aplikasi sekali bayar)</strong> — pembayaran diproses oleh Google Play. Aplikasi hanya menanyakan kepada Google Play apakah item sudah dibeli dan berapa harga lokalnya, untuk menentukan apakah Pro dibuka. Kami tidak pernah melihat atau menyimpan data pembayaran Anda (nomor kartu, alamat penagihan, dll.). Proses itu tunduk pada <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener\">Kebijakan Privasi Google</a>."]},
+        {"t": "p", "v": "Anda dapat meninjau dan mengelola pembelian di Google Play → Pembayaran dan langganan. Setelah memasang ulang, ketuk «Pulihkan pembelian» di aplikasi untuk membuka Pro kembali."}
+      ]},
+      {"h": "4. Pembagian ke pihak ketiga", "blocks": [
+        {"t": "p", "v": "Tidak ada. Catatan, foto, dan data penggunaan tidak dikirim ke pihak ketiga mana pun. Saat Anda memakai «Ekspor PDF / TXT / Markdown» atau «Cadangkan sebagai JSON», berkas ditulis ke lokasi yang Anda pilih, dan membagikannya sepenuhnya keputusan Anda."}
+      ]},
+      {"h": "5. Penyimpanan dan penghapusan", "blocks": [
+        {"t": "ul", "items": [
+          "Data berada di perangkat Anda dan bertahan sampai Anda menghapusnya.",
+          "Satu catatan: tarik (hapus) kartunya dan catatan hilang dari basis data.",
+          "Semua data: hapus pemasangan aplikasi. Penghapusan tidak dapat dibatalkan, jadi ekspor cadangan JSON lebih dulu.",
+          "Aplikasi tidak menyinkronkan ke cloud, sehingga tidak ada salinan di server yang perlu dihapus terpisah."
+        ]}
+      ]},
+      {"h": "6. Anak-anak", "blocks": [
+        {"t": "p", "v": "Pin Log adalah catatan kerja untuk orang dewasa dan pengguna umum. Aplikasi ini tidak ditujukan untuk anak di bawah 13 tahun dan tidak dengan sengaja mengumpulkan informasi anak — aplikasi ini sama sekali tidak mengumpulkan informasi siapa pun."}
+      ]},
+      {"h": "7. Hak Anda", "blocks": [
+        {"t": "p", "v": "Karena data hanya ada di perangkat Anda, akses, koreksi, ekspor, dan penghapusan semuanya dilakukan di dalam aplikasi — tanpa permintaan ke kami dan tanpa masa tunggu. Jika hukum setempat Anda (GDPR UE/Inggris, CCPA, dll.) memberi hak tambahan, hak itu sudah terpenuhi sejak desain: kami tidak menyimpan data pribadi Anda."}
+      ]},
+      {"h": "8. Perubahan", "blocks": [
+        {"t": "p", "v": "Jika versi mendatang menambahkan fitur yang memerlukan jaringan (misalnya sinkronisasi cloud), halaman ini akan diperbarui dan aplikasi akan memberi tahu Anda; perubahan penting baru berlaku setelah Anda menyetujuinya kembali."}
+      ]},
+      {"h": "9. Kontak", "blocks": [
+        {"t": "p", "v": "Pertanyaan, kekhawatiran, atau keluhan soal privasi: <a href=\"mailto:__EMAIL__\">__EMAIL__</a>. Kami biasanya membalas dalam 7 hari kerja."}
+      ]}
+    ],
+    "footer": "Pin Log · Halaman ini dapat disimpan offline dan juga dapat dibuka di aplikasi pada Pengaturan → Kebijakan Privasi."
+  }
+}

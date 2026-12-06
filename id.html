@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pin Log · Kebijakan Privasi</title>
+<style>
+  :root { --ink:#22301c; --muted:#5d6b54; --line:#dfe6d7; --bg:#fbfcf8; --accent:#3f6b33; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.75 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 22px 72px; }
+  .langs { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13.5px; margin:0 0 22px;
+            padding-bottom:14px; border-bottom:1px solid var(--line); }
+  .langs a { color:var(--accent); text-decoration:none; }
+  .langs a:hover { text-decoration:underline; }
+  .langs .cur { color:var(--muted); font-weight:600; }
+  h1 { font-size: 26px; line-height:1.3; margin: 0 0 6px; }
+  .sub { color: var(--muted); font-size: 14px; margin: 0 0 28px; }
+  h2 { font-size: 18px; margin: 32px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  h2:first-of-type { border-top: 0; padding-top: 0; }
+  p, li { font-size: 16px; }
+  ul { padding-left: 20px; }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0 4px; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; width: 30%; }
+  .note { background:#f1f6ec; border-left:3px solid var(--accent); padding:12px 14px; margin:18px 0; font-size:15px; }
+  footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
+  a { color: var(--accent); }
+  @media (max-width: 480px) {
+    th { width: 38%; }
+    main { padding: 26px 18px 60px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <nav class="langs"><a href="./index.html" hreflang="zh-CN">简体中文</a> <a href="./en.html" hreflang="en">English</a> <a href="./ja.html" hreflang="ja">日本語</a> <a href="./ko.html" hreflang="ko">한국어</a> <a href="./de.html" hreflang="de">Deutsch</a> <a href="./es.html" hreflang="es">Español</a> <a href="./pt.html" hreflang="pt">Português</a> <a href="./ru.html" hreflang="ru">Русский</a> <a href="./hi.html" hreflang="hi">हिन्दी</a> <span class="cur">Bahasa Indonesia</span></nav>
+  <h1>Kebijakan Privasi Pin Log</h1>
+  <p class="sub">Berlaku 6 Desember 2026 · Aplikasi: Pin Log (paket com.worklog.app.side)</p>
+
+  <div class="note">Singkatnya: <strong>catatan dan foto Anda hanya tersimpan di ponsel Anda sendiri.</strong> Kami tidak mengunggah, tidak mengumpulkan, tidak membagikan, dan tidak ada akun.</div>
+  <h2>1. Data yang kami kumpulkan</h2>
+  <p>Tidak ada. Aplikasi tidak memiliki server, tidak ada login, dan tidak memuat SDK analitik, iklan, atau pelacakan pihak ketiga. Setiap catatan, foto, dan nama proyek disimpan di basis data lokal aplikasi pada perangkat Anda.</p>
+  <h2>2. Kemampuan perangkat yang dipakai aplikasi</h2>
+  <table>
+    <tr><th>Kamera</th><td>Hanya saat Anda sendiri menekan «Ambil foto»: kamera sistem mengambil satu gambar dan gambarnya disimpan lokal bersama catatan. Aplikasi tidak memegang izin kamera dan tidak pernah memotret di latar belakang.</td></tr>
+    <tr><th>Foto / berkas</th><td>Hanya saat Anda sendiri menekan «Galeri»: pemilih foto sistem mengembalikan gambar yang Anda pilih. Aplikasi tidak meminta akses ke seluruh galeri atau penyimpanan.</td></tr>
+    <tr><th>Notifikasi</th><td>Hanya untuk pengingat harian yang Anda aktifkan sendiri. Dapat dimatikan di pengaturan sistem kapan saja.</td></tr>
+    <tr><th>Alarm presisi</th><td>Agar pengingat harian berbunyi tepat waktu. Jika sistem tidak mengizinkan, pengingat bergeser beberapa menit.</td></tr>
+    <tr><th>Getaran</th><td>Umpan balik haptik singkat saat menandai favorit; dapat dimatikan di pengaturan sistem.</td></tr>
+  </table>
+  <h2>3. Jaringan dan pembayaran</h2>
+  <p>Selain satu hal berikut, aplikasi tidak melakukan permintaan jaringan apa pun:</p>
+  <ul>
+    <li><strong>Buka Pro (pembelian dalam aplikasi sekali bayar)</strong> — pembayaran diproses oleh Google Play. Aplikasi hanya menanyakan kepada Google Play apakah item sudah dibeli dan berapa harga lokalnya, untuk menentukan apakah Pro dibuka. Kami tidak pernah melihat atau menyimpan data pembayaran Anda (nomor kartu, alamat penagihan, dll.). Proses itu tunduk pada <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Kebijakan Privasi Google</a>.</li>
+  </ul>
+  <p>Anda dapat meninjau dan mengelola pembelian di Google Play → Pembayaran dan langganan. Setelah memasang ulang, ketuk «Pulihkan pembelian» di aplikasi untuk membuka Pro kembali.</p>
+  <h2>4. Pembagian ke pihak ketiga</h2>
+  <p>Tidak ada. Catatan, foto, dan data penggunaan tidak dikirim ke pihak ketiga mana pun. Saat Anda memakai «Ekspor PDF / TXT / Markdown» atau «Cadangkan sebagai JSON», berkas ditulis ke lokasi yang Anda pilih, dan membagikannya sepenuhnya keputusan Anda.</p>
+  <h2>5. Penyimpanan dan penghapusan</h2>
+  <ul>
+    <li>Data berada di perangkat Anda dan bertahan sampai Anda menghapusnya.</li>
+    <li>Satu catatan: tarik (hapus) kartunya dan catatan hilang dari basis data.</li>
+    <li>Semua data: hapus pemasangan aplikasi. Penghapusan tidak dapat dibatalkan, jadi ekspor cadangan JSON lebih dulu.</li>
+    <li>Aplikasi tidak menyinkronkan ke cloud, sehingga tidak ada salinan di server yang perlu dihapus terpisah.</li>
+  </ul>
+  <h2>6. Anak-anak</h2>
+  <p>Pin Log adalah catatan kerja untuk orang dewasa dan pengguna umum. Aplikasi ini tidak ditujukan untuk anak di bawah 13 tahun dan tidak dengan sengaja mengumpulkan informasi anak — aplikasi ini sama sekali tidak mengumpulkan informasi siapa pun.</p>
+  <h2>7. Hak Anda</h2>
+  <p>Karena data hanya ada di perangkat Anda, akses, koreksi, ekspor, dan penghapusan semuanya dilakukan di dalam aplikasi — tanpa permintaan ke kami dan tanpa masa tunggu. Jika hukum setempat Anda (GDPR UE/Inggris, CCPA, dll.) memberi hak tambahan, hak itu sudah terpenuhi sejak desain: kami tidak menyimpan data pribadi Anda.</p>
+  <h2>8. Perubahan</h2>
+  <p>Jika versi mendatang menambahkan fitur yang memerlukan jaringan (misalnya sinkronisasi cloud), halaman ini akan diperbarui dan aplikasi akan memberi tahu Anda; perubahan penting baru berlaku setelah Anda menyetujuinya kembali.</p>
+  <h2>9. Kontak</h2>
+  <p>Pertanyaan, kekhawatiran, atau keluhan soal privasi: <a href="mailto:chrismead1991928@gmail.com">chrismead1991928@gmail.com</a>. Kami biasanya membalas dalam 7 hari kerja.</p>
+  <footer>Pin Log · Halaman ini dapat disimpan offline dan juga dapat dibuka di aplikasi pada Pengaturan → Kebijakan Privasi.</footer>
+</main>
+</body>
+</html>

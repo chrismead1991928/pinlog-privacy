@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pin Log · 개인정보 처리방침</title>
+<style>
+  :root { --ink:#22301c; --muted:#5d6b54; --line:#dfe6d7; --bg:#fbfcf8; --accent:#3f6b33; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.75 -apple-system,"Segoe UI",Roboto,"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 22px 72px; }
+  .langs { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13.5px; margin:0 0 22px;
+            padding-bottom:14px; border-bottom:1px solid var(--line); }
+  .langs a { color:var(--accent); text-decoration:none; }
+  .langs a:hover { text-decoration:underline; }
+  .langs .cur { color:var(--muted); font-weight:600; }
+  h1 { font-size: 26px; line-height:1.3; margin: 0 0 6px; }
+  .sub { color: var(--muted); font-size: 14px; margin: 0 0 28px; }
+  h2 { font-size: 18px; margin: 32px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  h2:first-of-type { border-top: 0; padding-top: 0; }
+  p, li { font-size: 16px; }
+  ul { padding-left: 20px; }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0 4px; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; width: 30%; }
+  .note { background:#f1f6ec; border-left:3px solid var(--accent); padding:12px 14px; margin:18px 0; font-size:15px; }
+  footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
+  a { color: var(--accent); }
+  @media (max-width: 480px) {
+    th { width: 38%; }
+    main { padding: 26px 18px 60px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <nav class="langs"><a href="./index.html" hreflang="zh-CN">简体中文</a> <a href="./en.html" hreflang="en">English</a> <a href="./ja.html" hreflang="ja">日本語</a> <span class="cur">한국어</span> <a href="./de.html" hreflang="de">Deutsch</a> <a href="./es.html" hreflang="es">Español</a> <a href="./pt.html" hreflang="pt">Português</a> <a href="./ru.html" hreflang="ru">Русский</a> <a href="./hi.html" hreflang="hi">हिन्दी</a> <a href="./id.html" hreflang="id">Bahasa Indonesia</a></nav>
+  <h1>Pin Log 개인정보 처리방침</h1>
+  <p class="sub">시행일: 2026년 12월 6일 · 대상 앱: Pin Log (패키지명 com.worklog.app.side)</p>
+
+  <div class="note">한 줄 요약: <strong>메모와 사진은 오직 사용자의 휴대폰에만 남습니다.</strong> 업로드하지 않고, 수집하지 않고, 공유하지 않으며, 계정도 없습니다.</div>
+  <h2>1. 수집하는 정보</h2>
+  <p>없습니다. 이 앱에는 서버도, 로그인도, 분석·광고·제3자 추적 SDK도 없습니다. 작성한 기록, 사진, 프로젝트 이름은 모두 기기 내부의 앱 전용 로컬 데이터베이스에 저장됩니다.</p>
+  <h2>2. 앱이 사용하는 기기 기능</h2>
+  <table>
+    <tr><th>카메라</th><td>사용자가 직접 「촬영」을 눌렀을 때만 시스템 카메라로 한 장을 찍고, 그 사진은 기록과 함께 기기에 저장됩니다. 카메라 권한을 보유하지 않으며 백그라운드에서 촬영하지 않습니다.</td></tr>
+    <tr><th>사진 / 파일</th><td>사용자가 직접 「앨범」을 눌렀을 때만 시스템 사진 선택기를 통해 선택한 이미지를 받습니다. 앨범 전체나 저장소에 대한 접근 권한은 요청하지 않습니다.</td></tr>
+    <tr><th>알림</th><td>사용자가 직접 켠 「매일 알림」에만 사용됩니다. 시스템 설정에서 언제든 끌 수 있습니다.</td></tr>
+    <tr><th>정확한 알람</th><td>매일 알림이 최대한 정시에 울리도록 하기 위해서입니다. 시스템이 허용하지 않으면 몇 분 이내의 대략적인 시각으로 동작합니다.</td></tr>
+    <tr><th>진동</th><td>즐겨찾기 전환 시의 짧은 촉각 피드백이며, 시스템 설정에서 끌 수 있습니다.</td></tr>
+  </table>
+  <h2>3. 네트워크와 결제</h2>
+  <p>다음 한 가지를 제외하고 앱은 어떤 네트워크 요청도 하지 않습니다:</p>
+  <ul>
+    <li><strong>Pro 잠금 해제(1회성 인앱 결제)</strong> — 결제는 Google Play가 처리합니다. 앱은 Pro 잠금 해제 여부를 판단하기 위해 「이 상품을 구매했는지」와 「현지 통화 가격」만 Google Play에 조회합니다. 카드 번호, 청구지 주소 등 결제 정보는 확인하거나 저장하지 않습니다. 이 처리에는 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 개인정보처리방침</a>이 적용됩니다.</li>
+  </ul>
+  <p>구매 내역은 Google Play의 「결제 및 정기 결제」에서 언제든 확인·관리할 수 있습니다. 재설치 후 앱의 「구매 복원」을 누르면 Pro가 다시 활성화됩니다.</p>
+  <h2>4. 제3자 제공</h2>
+  <p>없습니다. 기록, 사진, 이용 정보를 어떤 제3자에게도 전송하지 않습니다. 「PDF / TXT / Markdown 내보내기」 또는 「JSON으로 백업」을 사용하면 파일은 사용자가 선택한 기기 내 위치에 저장되며, 공유 여부는 전적으로 사용자의 결정입니다.</p>
+  <h2>5. 보관과 삭제</h2>
+  <ul>
+    <li>데이터는 기기에 저장되며 사용자가 삭제할 때까지 유지됩니다.</li>
+    <li>개별 기록: 카드를 뽑아(삭제) 내면 데이터베이스에서 제거됩니다.</li>
+    <li>전체 데이터: 앱을 삭제하면 모두 사라집니다. 삭제는 되돌릴 수 없으니 먼저 「데이터 백업」으로 JSON을 내보내세요.</li>
+    <li>클라우드 동기화를 하지 않으므로 별도로 지울 서버 사본은 없습니다.</li>
+  </ul>
+  <h2>6. 아동</h2>
+  <p>이 앱은 성인 및 일반 사용자의 업무 기록을 위한 것이며, 만 13세 미만 아동을 대상으로 하지 않습니다. 아동의 정보를 의도적으로 수집하지도 않습니다(애초에 누구의 정보도 수집하지 않습니다).</p>
+  <h2>7. 사용자의 권리</h2>
+  <p>데이터가 기기에만 존재하므로 열람·정정·내보내기·삭제는 모두 앱 안에서 바로 처리되며, 별도 신청이나 대기 시간이 필요하지 않습니다. EU·영국 GDPR, CCPA 등 지역 법령이 추가 권리를 정하고 있더라도, 당사가 개인정보를 보유하지 않는 설계 자체로 이미 충족됩니다.</p>
+  <h2>8. 방침의 변경</h2>
+  <p>향후 네트워크가 필요한 기능(예: 클라우드 동기화)을 추가하면 이 페이지를 갱신하고 앱에서도 알려 드립니다. 중요한 변경은 다시 동의를 받은 뒤 적용됩니다.</p>
+  <h2>9. 문의</h2>
+  <p>개인정보 관련 문의·우려·불만은 <a href="mailto:chrismead1991928@gmail.com">chrismead1991928@gmail.com</a>로 보내 주세요. 보통 영업일 기준 7일 이내에 답변드립니다.</p>
+  <footer>Pin Log · 이 페이지는 오프라인으로 저장할 수 있으며, 앱의 「설정 → 개인정보 처리방침」에서 언제든 열 수 있습니다.</footer>
+</main>
+</body>
+</html>

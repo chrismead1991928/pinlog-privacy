@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pin Log · Política de privacidade</title>
+<style>
+  :root { --ink:#22301c; --muted:#5d6b54; --line:#dfe6d7; --bg:#fbfcf8; --accent:#3f6b33; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.75 -apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 22px 72px; }
+  .langs { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:13.5px; margin:0 0 22px;
+            padding-bottom:14px; border-bottom:1px solid var(--line); }
+  .langs a { color:var(--accent); text-decoration:none; }
+  .langs a:hover { text-decoration:underline; }
+  .langs .cur { color:var(--muted); font-weight:600; }
+  h1 { font-size: 26px; line-height:1.3; margin: 0 0 6px; }
+  .sub { color: var(--muted); font-size: 14px; margin: 0 0 28px; }
+  h2 { font-size: 18px; margin: 32px 0 8px; padding-top: 8px; border-top: 1px solid var(--line); }
+  h2:first-of-type { border-top: 0; padding-top: 0; }
+  p, li { font-size: 16px; }
+  ul { padding-left: 20px; }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0 4px; font-size: 15px; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; width: 30%; }
+  .note { background:#f1f6ec; border-left:3px solid var(--accent); padding:12px 14px; margin:18px 0; font-size:15px; }
+  footer { margin-top: 40px; color: var(--muted); font-size: 14px; }
+  a { color: var(--accent); }
+  @media (max-width: 480px) {
+    th { width: 38%; }
+    main { padding: 26px 18px 60px; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <nav class="langs"><a href="./index.html" hreflang="zh-CN">简体中文</a> <a href="./en.html" hreflang="en">English</a> <a href="./ja.html" hreflang="ja">日本語</a> <a href="./ko.html" hreflang="ko">한국어</a> <a href="./de.html" hreflang="de">Deutsch</a> <a href="./es.html" hreflang="es">Español</a> <span class="cur">Português</span> <a href="./ru.html" hreflang="ru">Русский</a> <a href="./hi.html" hreflang="hi">हिन्दी</a> <a href="./id.html" hreflang="id">Bahasa Indonesia</a></nav>
+  <h1>Política de privacidade do Pin Log</h1>
+  <p class="sub">Em vigor desde 6 de dezembro de 2026 · Aplicativo: Pin Log (pacote com.worklog.app.side)</p>
+
+  <div class="note">Em uma frase: <strong>suas notas e fotos ficam no seu próprio celular.</strong> Não enviamos, não coletamos, não compartilhamos e não há conta.</div>
+  <h2>1. Quais dados coletamos</h2>
+  <p>Nenhum. O aplicativo não tem servidor, nem login, nem SDK de análise, publicidade ou rastreamento de terceiros. Cada nota, foto e nome de projeto é gravado no banco de dados local do aplicativo, no seu aparelho.</p>
+  <h2>2. Recursos do aparelho que o aplicativo usa</h2>
+  <table>
+    <tr><th>Câmera</th><td>Só quando você toca em «Tirar foto»: a câmera do sistema faz uma imagem e ela é gravada localmente junto da nota. O aplicativo não mantém a permissão de câmera e nunca fotografa em segundo plano.</td></tr>
+    <tr><th>Fotos / arquivos</th><td>Só quando você toca em «Galeria»: o seletor de fotos do sistema devolve as imagens escolhidas. Não pedimos acesso à galeria inteira nem ao armazenamento.</td></tr>
+    <tr><th>Notificações</th><td>Apenas para o lembrete diário que você mesmo ativa. Pode desligá-lo nas configurações do sistema a qualquer momento.</td></tr>
+    <tr><th>Alarmes exatos</th><td>Para o lembrete diário tocar na hora certa. Se o sistema não permitir, o aviso varia em alguns minutos.</td></tr>
+    <tr><th>Vibração</th><td>Um breve retorno tátil ao marcar um favorito; pode ser desativado nas configurações do sistema.</td></tr>
+  </table>
+  <h2>3. Rede e pagamentos</h2>
+  <p>Exceto pelo item abaixo, o aplicativo não faz nenhuma requisição de rede:</p>
+  <ul>
+    <li><strong>Desbloqueio Pro (compra única no aplicativo)</strong> — o pagamento é processado pelo Google Play. O aplicativo apenas pergunta ao Google Play se o item já foi comprado e qual é o preço localizado, para decidir se desbloqueia o Pro. Nunca vemos nem armazenamos seus dados de pagamento (número do cartão, endereço de cobrança etc.). Esse tratamento segue a <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Política de Privacidade do Google</a>.</li>
+  </ul>
+  <p>Você pode ver e gerenciar a compra em Google Play → Pagamentos e assinaturas. Após reinstalar, toque em «Restaurar compra» no aplicativo para desbloquear o Pro novamente.</p>
+  <h2>4. Compartilhamento com terceiros</h2>
+  <p>Nenhum. Notas, fotos e dados de uso não são enviados a terceiros. Ao usar «Exportar PDF / TXT / Markdown» ou «Backup em JSON», o arquivo é gravado no local que você escolher, e compartilhá-lo é decisão sua.</p>
+  <h2>5. Retenção e exclusão</h2>
+  <ul>
+    <li>Os dados ficam no seu aparelho e permanecem até você excluí-los.</li>
+    <li>Uma nota: ao puxar (excluir) o cartão, ela sai do banco de dados.</li>
+    <li>Tudo: desinstale o aplicativo. A exclusão é irreversível, então exporte um backup em JSON antes.</li>
+    <li>O aplicativo não sincroniza com nuvem, portanto não existe cópia no servidor para apagar à parte.</li>
+  </ul>
+  <h2>6. Crianças</h2>
+  <p>O Pin Log é um diário de obra/trabalho para adultos e público geral. Não é direcionado a menores de 13 anos e não coleta intencionalmente informações de crianças — na verdade, não coleta informação de ninguém.</p>
+  <h2>7. Seus direitos</h2>
+  <p>Como os dados existem apenas no seu aparelho, acesso, correção, exportação e exclusão são feitos dentro do aplicativo, sem pedido a nós e sem espera. Se a lei local (GDPR da UE/Reino Unido, CCPA etc.) prevê direitos adicionais, eles já são atendidos pelo próprio desenho: não mantemos dados pessoais seus.</p>
+  <h2>8. Mudanças</h2>
+  <p>Se uma versão futura adicionar recursos que exijam rede (por exemplo, sincronização na nuvem), esta página será atualizada e o aplicativo avisará; mudanças relevantes só valerão após novo consentimento.</p>
+  <h2>9. Contato</h2>
+  <p>Dúvidas, preocupações ou reclamações sobre privacidade: <a href="mailto:chrismead1991928@gmail.com">chrismead1991928@gmail.com</a>. Normalmente respondemos em até 7 dias úteis.</p>
+  <footer>Pin Log · Esta página pode ser salva offline e também é acessível no aplicativo em Ajustes → Política de privacidade.</footer>
+</main>
+</body>
+</html>
